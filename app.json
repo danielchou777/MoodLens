@@ -24,6 +24,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6f91639a-49a4-479d-af8d-8777c4128984"
+      }
+    },
+    "owner": "danielchou777",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6f91639a-49a4-479d-af8d-8777c4128984"
     }
   }
 }
